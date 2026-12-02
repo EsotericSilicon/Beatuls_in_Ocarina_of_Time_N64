@@ -71,7 +71,7 @@ in a safe place for future reference. Do not let Ringo eat it.*
 Long ago, in the land of Hyrule, the Great Deku Tree watched over the Kokiri Forest. He was old. He was wise. He
 was, frankly, **not well**, and he had been putting off his check-up for about four hundred years.
 
-One fateful night, Link is taken over by a strange, musical parasite known simple as a Beatul. Still asleep, Link begins having a nightmare... 
+One fateful night, Link is taken over by a strange, musical parasite known simply as a Beatul. Still asleep, Link begins having a nightmare... 
 
 
 ***It's the TAX MAN!***
