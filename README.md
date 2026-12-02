@@ -360,19 +360,13 @@ Choose Options for making the bar smaller or hidden are in the Settings Menu. Se
 
 ### WARNING: THE CORRUPTER
 
-Somewhere in the quest you may be handed the **Corrupter**, a VineShroom cartridge that scrambles bits of the game
+Somewhere in the quest you may be handed the **Corrupter**, an item that scrambles bits of the game
 while you play. Read this before you use it:
 
 - It can cause **crashes and lost save data**, and may even damage real hardware, however carefully it is kept to "safe"
   corruptions. **Saving is switched off** from the first corruption until you reset the game, and even then it can't promise
   your saves, or other games' saves on a Controller Pak, are safe.
 - It can cause **flashing lights and patterns**. **Do not use it if you have photosensitive epilepsy or get seizures.**
-- **The first time ever** you try it, you get the full warning, over several pages you can't skip, and have to accept it.
-  That is remembered on your cartridge and Controller Pak (nothing could be saved afterwards, so it's written the moment
-  you accept).
-- **After that**, every time you start it you get one short page: *Corrupter ON: saving is off till reset. Flashing
-  lights: seizure warning!* with **Do it!** or **Don't**. You can skip the text with B to get straight to the choice.
-  You are asked again after each reset or restart.
 
 ---
 
@@ -386,8 +380,7 @@ give you the games themselves, please don't ask.
 
 - **The Legend of Zelda: Ocarina of Time**, **USA (NTSC-U), version 1.2** ("Rev 2"), dumped from your own cartridge.
 - **The Legend of Zelda: Majora's Mask**, **USA**, dumped from your own cartridge (the mod borrows from it).
-- Any byte order (`.z64`, `.v64` or `.n64`): the script fixes it. Version 1.0 or 1.1 of Ocarina of Time, the PAL versions, the
-  GameCube/Virtual Console versions and Master Quest **will not work**; the script tells you if a ROM isn't the right one.
+- Any byte order (`.z64`, `.v64` or `.n64`): the script fixes it. Version 1.0 or 1.1 of Ocarina of Time, the PAL versions, the GameCube/Virtual Console versions and Master Quest **will not work**; the script tells you if a ROM isn't the right one.
   The checksums it expects (SHA-256, in `.z64` order):
 
   ```
@@ -425,7 +418,6 @@ Mask, 64 MB, big-endian), so a patcher like Flips or Rom Patcher JS only works o
 - **Emulators:** The F3DEX3 builds use advanced graphics microcode. They have been played on **Gopher64** and
   **ares** on **Linux** so far. Other emulators and graphics plugins, browser emulators, and real hardware with a flash cart have **not been confirmed**, and some may show broken graphics or fail to start: that's what the **Compatibility** builds are for.
 - **Twinstick** mode needs a second controller, or an emulator that maps a second analog stick to controller 2.
-- Your save is stored by the emulator like any other N64 save.
 
 ---
 
@@ -439,13 +431,12 @@ the videos of, **RednasVGM**.
 - **"[Vinesauce] Vinny's Vineshroom"** (https://skfb.ly/onrzD) by **SaltySaveState**, licensed under
   [Creative Commons Attribution 4.0](http://creativecommons.org/licenses/by/4.0/). The model was simplified and
   retextured for the N64.
-- **N64 console model** (Kokiri Forest) by **BitSoft** (https://bitsoft.itch.io, https://www.cgtrader.com/designers/BitSoft),
-  converted and recompressed for the N64.
+- **N64 console model** (Kokiri Forest) by **BitSoft** (https://bitsoft.itch.io, https://www.cgtrader.com/designers/BitSoft), converted and recompressed for the N64.
 
-**Development disclosure.** I designed and directed the creation of modding tools, tested builds, gave feedback, and edited its content using said tools and some programming.
+**Development disclosure.** I designed and directed the creation of modding tools, tested builds, gave feedback, and edited its content using said tools and some manual programming. 
 I used AI coding assistants (ChatGPT Codex and Claude) extensively as programming and learning tools: they wrote
 much of the mod's C code (filling a knowledge gap from modern game development being simpler languages like C#), build scripts and editing tools under that direction. The HackerOoT project and its
-contributors made the underlying work we built upon, and should not be credited with, or blamed for, the AI-assisted mod code.
+contributors made the underlying work we built upon, and should not be credited with, or blamed for, the AI-assisted mod code. Audio was processed using a stem splitter tool and Audacity to prepare the voice clips, and the custom-built tool (which feels a bit like old Fruity Loops, IYKYK) was used to edit the music, and align the samples with the music. 
 
 This is a non-commercial fan project. It is not affiliated with or endorsed by Nintendo, The Beatles or their
 estates, RednasVGM, or Vinesauce. *The Legend of Zelda* and *Nintendo 64* are trademarks of Nintendo. No ROMs are
