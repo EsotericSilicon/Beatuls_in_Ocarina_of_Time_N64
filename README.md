@@ -242,7 +242,7 @@ change a setting with **Left/Right**, and close with **B**. Hold **Up** or **Dow
 | | B skips text | **Always** (default): B and the text speed hurry every message, even ones the game marks unskippable. **When allowed**: the original rule |
 | | Hold Start | Hold Start to skip story scenes |
 | | Quick items | Skip the hold-it-over-your-head pose for chest items you already have |
-| | Item magnet | **On** (default): rupees and items swirl into Link when he's near. They're a little slower than before. Off: pick them up by hand |
+| | Item magnet | **On** (default): rupees and items swirl into Link when he's near. Off: pick them up by hand |
 | | Damage taken | Half, Normal, Double, Quadruple or One hit KO |
 | | Beatuls help | Whether the rest of the band joins in when you fight |
 | | | **Start New Game** · **Quit Game** |
@@ -264,7 +264,7 @@ change a setting with **Left/Right**, and close with **B**. Hold **Up** or **Dow
   out their
   [special move](#multiplayer-controls-up-to-four-controllers) instead.
 - **John throws rocks.** He picks them up and throws them at enemies. Usually. In a dungeon a stray rock won't hurt
-  you, but it might still knock you off your feet. Out in the forest, duck.
+  you, but it might still knock you off your feet. Out in the forest or at a Waffle House? Duck.
 - **Everybody wears a name tag**, so you always know who's who. Name tags can be turned off in the settings.
 
 ---
@@ -306,14 +306,13 @@ Choose Options for making the bar smaller or hidden are in the Settings Menu. Se
 
 **The band**
 - Play as **John, Paul, George or Ringo**; the other three follow you as companions with name tags.
-- **Swap** to any bandmate with the A Button; the save remembers who you are, and the title screen shows them.
+- **Swap** to any bandmate with the A Button
 - Companions **fight alongside you** (optional), keep their distance, and attack with spinning jumps, or one time in
   three with their special move: Paul's ground pound, George's spinning sweep or Ringo's front-flip leap.
 - **1–4 players:** in **Multiplayer**, controllers 2–4 each play a Beatul (P2/P3/P4 over their heads), with
   jumps, attack jumps, a special move each and a Start menu to switch who you are. With Twinstick, player 1 keeps controllers 1 and 2 and friends join on 3 and 4.
 - John picks up and **throws rocks** at enemies.
 - Companions **find their way** around the forest, and drop back in if they get lost.
-- Each Beatul **wakes up at his own spot** after the opening.
 - Beatul-themed **outfits, faces and portraits**, plus guest stars featured in RednasVGM's videos.
 
 **Music**
