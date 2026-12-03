@@ -1,4 +1,4 @@
-# The Beatuls: Ocarina of Time for Nintend0 64 — Episode I
+# The Beatuls: Ocarina of Time for Nintendo 64 — Episode I
 
 > *An unofficial fan mod of The Legend of Zelda: Ocarina of Time, distributed as a patch. You need your own copy of
 > the game. Jump to [How to patch your game](#how-to-patch-your-game) if you just want to play.*
@@ -446,6 +446,6 @@ included or distributed.
 
 *Nintendo® 64 · Expansion Pak™ required · Rumble Pak™ compatible · 1-4 players*
 
-**The Beatuls: Ocarina of Time for Nintend0 64 · EPISODE I**
+**The Beatuls: Ocarina of Time for Nintendo 64 · EPISODE I**
 
 </div>
