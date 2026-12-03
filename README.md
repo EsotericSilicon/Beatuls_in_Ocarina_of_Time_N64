@@ -214,9 +214,6 @@ Turn the power ON. Enjoy the modern 16khz reproduction of the Beatuls beautiful 
 
 The game **saves automatically** as you play. A spinning record appears in the top-right corner whenever it saves.
 
-> **Widescreen:** If you choose 16:9 widescreen, the game remembers it and starts in widescreen next time. Set your
-> emulator or TV to stretch the picture to 16:9.
-
 ---
 
 ### THE BEAT-ULS SETTINGS MENU
