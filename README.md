@@ -405,15 +405,15 @@ run the script with `--build 1` (a number from the menu) or `--build all`. The p
 wrong or damaged ROMs can't produce a broken game; the script says what's wrong. `ootmm&k.tmp` is the two games glued
 together while patching: delete it afterwards (or add `--delete-tmp`).
 
-*Prefer a patcher program?* Every patch is made against the two games glued together (Ocarina of Time first, then Majora's
-Mask, 64 MB, big-endian), so a patcher like Flips or Rom Patcher JS only works on that file: the script's `ootmm&k.tmp`.
+*Prefer a patcher program instead of running a script?* Every patch is made against the two games glued together (Ocarina of Time first, then Majora's
+Mask, 64 MB, big-endian) MM pasted immediately after OOT, ideally in an hex editor. A patcher like Flips or Rom Patcher JS only works on that file: the script's `ootmm&k.tmp`.
 
 #### 3. Play it
 
 - **The Expansion Pak is required.** In an emulator, make sure the Expansion Pak (8 MB memory) is turned on.
 - **Emulators:** The F3DEX3 builds use advanced graphics microcode. They have been played on **Gopher64** and
   **ares** on **Linux** so far. Other emulators and graphics plugins, browser emulators, and real hardware with a flash cart have **not been confirmed**, and some may show broken graphics or fail to start: that's what the **Compatibility** builds are for.
-- **Twinstick** mode needs a second controller, or an emulator that maps a second analog stick to controller 2.
+- **Twinstick** mode needs a second controller, an emulator that allows mapping P2's buttons and sticks to P1's controller, or an external program like Ctrlassist that lets you map one real controller as two virtual controllers. Currently it simply maps the control stick as the right/camera stick, and maps P2's A as an extra jump button. Dual-N64 controller mode coming as soon as I figure out a way to make that not suck by default. 
 
 ---
 
@@ -432,11 +432,11 @@ the videos of, **RednasVGM**.
 **Development disclosure.** I designed and directed the creation of modding tools, tested builds, gave feedback, and edited its content using said tools and some manual programming. 
 I used AI coding assistants (ChatGPT Codex and Claude) extensively as programming and learning tools: they wrote
 much of the mod's C code (filling a knowledge gap from modern game development being simpler languages like C#), build scripts and editing tools under that direction. The HackerOoT project and its
-contributors made the underlying work we built upon, and should not be credited with, or blamed for, the AI-assisted mod code. Audio was processed using a stem splitter tool and Audacity to prepare the voice clips, and the custom-built tool (which feels a bit like old Fruity Loops, IYKYK) was used to edit the music, and align the samples with the music. 
+contributors made the underlying work we built upon, and should not be credited with, or blamed for, the AI-assisted mod code. Audio was processed using a stem splitter tool and Audacity to prepare the voice clips, and the custom-built tool (which feels a bit like old Fruity Loops, IYKYK) was used to edit the music, and align the samples with the music. Various other tools such as map editors, cutscene editors, text editors, and shortcuts between these tools were generated, while I used said tools to make the mod happen. One goal is for the Beatuls Tool to eventually become a general-purpose OOT/MM modding tool for the N64 version of the games. 
 
-This is a non-commercial fan project. It is not affiliated with or endorsed by Nintendo, The Beatles or their
-estates, RednasVGM, or Vinesauce. *The Legend of Zelda* and *Nintendo 64* are trademarks of Nintendo. No ROMs are
-included or distributed.
+This is a non-commercial fan project and work of parody. It is not affiliated with or endorsed by Nintendo, The Beatles or their
+estates, RednasVGM, Vinesauce, or any other creator/IP/media included. *The Legend of Zelda* and *Nintendo 64* are trademarks of Nintendo. No ROMs are
+included or distributed. 
 
 <div align="center">
 
