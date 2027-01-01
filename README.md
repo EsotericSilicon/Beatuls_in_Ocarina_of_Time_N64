@@ -1,33 +1,9 @@
 # The Beatuls: Ocarina of Time for Nintendo 64 — Episode I
 
 > *An unofficial fan mod of The Legend of Zelda: Ocarina of Time, distributed as a patch. You need your own copy of
-> the game. Jump to [How to patch your game](#how-to-patch-your-game) if you just want to play.*
-
----
-
-## A note from whoever found this
-
-It was a Tuesday. There was a sound like a cassette being eaten by a VCR the size of a cathedral, and then a hole
-opened in the air above my desk. It was round, slightly blue, and smelled faintly of incense and printer toner.
-
-Something fell out. Then the hole closed, politely, like a door in a library.
-
-The something was a Nintendo 64 box. Shrink-wrap torn at one corner. Grey cartridge inside, a little heavier than
-it should be. The label art showed four mop-topped young men in matching tunics standing in front of the Great
-Deku Tree, a sticker in the corner said **"NOW WITH EXPANSION PAK™ POWER!"**, and the little badge on the side
-read **1–4 PLAYERS**.
-
-As far as I can tell, in the universe this came from, a band called **The Beatuls** licensed their likenesses to
-Nintendo, and Nintendo did what it did to *Doki Doki Panic* — only backwards. Instead of turning someone else's game
-into a Mario game, they turned a Zelda game into a *Beatuls* game.
-
-I have transcribed the instruction booklet below exactly as I found it.
-
----
+> Ocarina of Time, as well as Majora's Mask. If you just want to play, go straight to [How to Patch Your Game](#13-how-to-patch-your-game).*
 
 ![Front of the box](images/01-box-art.png)
-
----
 
 <div align="center">
 
@@ -35,412 +11,561 @@ I have transcribed the instruction booklet below exactly as I found it.
 
 **NUS-NZLE-BTL**
 
-**1–4 PLAYERS** · Rumble Pak™ compatible
-
-*Thank you for selecting* **The Beatuls: Ocarina of Time — Episode I** *for your Nintendo® 64 system.
-Please read this instruction booklet thoroughly to ensure maximum enjoyment of your new game. Keep this booklet
-in a safe place for future reference. Do not let Ringo eat it.*
+**1–4 PLAYERS** · Expansion Pak™ required · Rumble Pak™ and Controller Pak™ compatible
 
 </div>
 
 ---
 
-### CONTENTS
+## ⚠ CAUTION: PLEASE READ BEFORE PLAYING
 
-1. [The Story So Far](#the-story-so-far)
-2. [Meet the Band](#meet-the-band)
-3. [Using the N64 Controller](#using-the-n64-controller)
-4. [Starting the Game](#starting-the-game)
-5. [The Beat-Uls Settings Menu](#the-beat-uls-settings-menu)
-6. [The Band at Your Side](#the-band-at-your-side)
-7. [Swapping Beatuls](#swapping-beatuls)
-8. [Items and Songs of Note](#items-and-songs-of-note)
-9. [Sing Along!](#sing-along)
-10. [Your Quest](#your-quest)
-11. [Secrets & Strange Things](#secrets--strange-things)
-12. [Complete Feature List](#complete-feature-list)
-13. [How to Patch Your Game](#how-to-patch-your-game)
-14. [Credits](#credits)
+**FLASHING LIGHTS.** This game contains flashing lights and patterns. One item in particular, the **Corrupter**, can
+produce them without warning. **Do not use the Corrupter if you have photosensitive epilepsy or have ever had a
+seizure.** If you feel dizzy or unwell while playing, stop at once and consult a doctor.
 
-*These instructions are up to date as of commit `9e69e7e` (2 December 2026). Anything added after that isn't in here yet.*
+**THE CORRUPTER AND YOUR SAVED GAMES.** The Corrupter scrambles parts of the game while you play. It can cause crashes and
+lost save data, and may even damage real hardware.
+
+- Saving is switched off from the first corruption until you reset the game.
+- Even so, the safety of your saved games, or of other games' data on a Controller Pak, cannot be guaranteed.
+- The game always asks before the Corrupter starts. If in doubt, choose **Don't**.
 
 ---
 
-### THE STORY SO FAR
+*Thank you for selecting* **The Beatuls: Ocarina of Time — Episode I** *for your Nintendo® 64 system. Please read this
+instruction booklet thoroughly to ensure maximum enjoyment of your new game, and keep it in a safe place for future
+reference.*
 
-Long ago, in the land of Hyrule, the Great Deku Tree watched over the Kokiri Forest. He was old. He was wise. He
-was, frankly, **not well**, and he had been putting off his check-up for about four hundred years.
+**This booklet assumes you have already played Ocarina of Time.** Exploring, Z-Targeting, the ocarina and the other basics
+work the way you remember. The pages that follow cover what is new or different.
 
-One fateful night, Link is taken over by a strange, musical parasite known simply as a Beatul. Still asleep, Link begins having a nightmare... 
+## CONTENTS
 
+1. [The Story](#1-the-story)
+2. [Meet the Band](#2-meet-the-band)
+3. [Controller Functions](#3-controller-functions)
+4. [Starting the Game](#4-starting-the-game)
+5. [The Pause Screens](#5-the-pause-screens)
+6. [Basic Actions](#6-basic-actions)
+7. [Weapons and Combat](#7-weapons-and-combat)
+8. [Items and Equipment](#8-items-and-equipment)
+9. [Songs and Lyrics](#9-songs-and-lyrics)
+10. [Multiplayer](#10-multiplayer)
+11. [The Beat-Uls Settings](#11-the-beat-uls-settings)
+12. [Hints and Secrets](#12-hints-and-secrets)
+13. [How to Patch Your Game](#13-how-to-patch-your-game)
+14. [Credits](#14-credits)
 
-***It's the TAX MAN!***
+---
+
+## 1. THE STORY
+
+Long ago, in the land of Hyrule, the Great Deku Tree watched over the Kokiri Forest. He was old. He was wise. He was infested with parasites.
+
+One fateful night, a strange, benevolent, musical parasite known only as a **Beatul** took hold of Link as he slept. Before long he was
+in the grip of a terrible nightmare...
+
+***It was the TAX MAN!***
 
 ![The nightmare](images/02-nightmare-tax-man.png)
 
-When he wakes, he is not alone. Four musicians from Liverpool have tumbled into Hyrule and into his heart...LITERALLY!:
-**John, Paul, George and Ringo — The Beatuls!** Whichever one of them puppets Link, the other three will follow along and fight at your side. 
+When Link awoke, he was not alone. Four musicians from Liverpool had tumbled into Hyrule and into his heart, quite
+literally: **John, Paul, George and Ringo, the Beatuls!** By morning, it was as if they had always lived in the forest. And literally cannot get away from Link.
 
-Overnight it felt like the Beatuls have been here all along! 
-
-The Great Deku Tree has summoned the Beatuls for help, but are they really the best choice here? We shall see... 
-
-
-**
+Now the Great Deku Tree has summoned the Beatuls to help him. Are they really the best choice for the job? That is up to
+you!
 
 ---
 
-### MEET THE BAND
+## 2. MEET THE BAND
 
-| | |
-|---|---|
-| ![Paul](images/04-paul.png) | **PAUL** — The cute one. Seems to like the Rolling Stones. |
-| ![John](images/03-john.png) | **JOHN** — The clever one. Will pick up a rock and throw it at whatever is bothering you. Will also, sometimes, throw it at whatever is *not* bothering you. |
-| ![George](images/05-george.png) | **GEORGE** — The quiet one. Knows the forest paths better than anyone and will find his own way to where he needs to be. His sweetheart **Pattie** has a song named after her. |
-| ![Ringo](images/06-ringo.png) | **RINGO** — The funny one. Likes to jump and flip. |
+You play as one Beatul, who steers Link. The other three follow along and fight at your side. Each has a
+**special move** of his own.
 
----
-
-### USING THE N64 CONTROLLER
-
-![Controller diagram](images/07-controller.png)
-
-Player 1 chooses **Classic** or **Twinstick** under **Controls** in the
-[Beat-Uls Settings](#the-beat-uls-settings-menu). Up to three friends can join as your bandmates at any time: they
-just press **Start** on their controller.
-
-#### CLASSIC CONTROLS (one controller)
-
-| Button | Action |
-|---|---|
-| **Control Stick** | Walk / run |
-| **A Button** | Action: talk, open, climb — or **Swap**, **Sleep** and **Check** when they appear on the A Button |
-| **B Button** | Swing your sword |
-| **Z Button** | Target (Z-Targeting) |
-| **R Button** | Shield |
-| **L Button** | **Jump!** |
-| **C Buttons** | Use the items set to them; **C-Up** looks around |
-| **Start** | Pause menu. **Hold** to skip a cutscene, if turned on |
-| **D-Pad Up** *(on the pause screen)* | Open the **Beat-Uls Settings** menu |
-| **D-Pad Left / Right** | Switch Z-Target to the next enemy (when **Flick target** is on) |
-
-#### TWINSTICK CONTROLS (two controllers)
-
-For players who like their cameras modern. Plug a second controller into **port 2**, or let your emulator map a
-second analog stick to it.
-
-| Button | Action |
-|---|---|
-| **Controller 1** | Everything above |
-| **Controller 2 Control Stick** | Turn the camera freely (and aim items) |
-| **Controller 2 A Button** | **Jump!** |
-
-Camera speed and inversion are set in the [Beat-Uls Settings](#the-beat-uls-settings-menu).
-
-#### MULTIPLAYER CONTROLS (up to four controllers)
-
-Why let the computer have all the fun? Your friends can play as your bandmates: **press Start on controller 2, 3 or
-4 to join** (any time, no menus). Player 1 keeps whichever controls they chose above; **players 2, 3 and 4** each take
-a Beatul. If player 1 plays Twinstick, controller 2 is theirs, so friends join on **controllers 3 and 4** as **P3**
-and **P4**. Choosing **No one** on a player's Start menu leaves again; Start joins again.
-
-With **Split** on, the screen splits as soon as someone joins, and turns into **quadrants** once two friends have
-joined. With Split off, everyone shares one screen: the camera slides and pulls back to keep the band in view. A
-Beatul that wanders off pulls the camera less and less, a hint to come back before they're fetched.
-
-**Multiplayer** in the settings menu is on to begin with; it shows **Start joins** until someone does, then who has
-joined. Turn it off and Start on controllers 2-4 does nothing.
-
-![Players 2-4 with their numbers](images/21-multiplayer.png)
-
-- **Joining in:** in the forest, walk up to a bandmate. Once he's close enough to Z-Target, he's handed to the next
-  controller waiting: **P2** (blue), **P3** (yellow) or **P4** (green). Inside a dungeon your bandmates are always
-  close enough, so everyone joins right away. The player's number floats over his head (above his name tag, if name
-  tags are shown).
-- A controller that isn't plugged in never gets a Beatul, and a player who unplugs hands his Beatul back to the
-  computer.
-
-| Button (players 2–4) | Action |
-|---|---|
-| **Control Stick** | Walk / run |
-| **A Button** | **Jump!** |
-| **B Button** | **Attack jump**, a flipping leap that hits what it lands on |
-| **C-Left** | **Special move** (see below) |
-| **Start** | Choose who to be |
-
-**SPECIAL MOVES**
-
-| Beatul | Special |
-|---|---|
-| **John** | Conjures a rock and throws it at the nearest enemy, or straight ahead |
-| **Paul** | **Ground pound**: a hop, a slam, and a shockwave that knocks back everything around him |
-| **George** | **Spinning sweep**: two fast spins that hit everything around him |
-| **Ringo** | **Front-flip leap**: a long, high flip that lands on whatever is in front of him |
-
-**CHOOSING WHO TO BE.** Press **Start** and a menu opens with the band's names. Pick one with the Control Stick or
-D-Pad and press **A** (**B** or **Start** closes it). You and that Beatul **trade places**: you become him where he
-stood, and whoever was playing him (the computer, or a friend) takes over the one you left. Choose the Beatul player 1
-is playing as and it's a proper **Swap**, the same as player 1 pressing A beside a bandmate: your Beatul runs over to
-player 1, and when the swap is done player 1 is your old Beatul and you're player 1's. 
-
-Need a break, or left behind? Choose **No one**: your Beatul goes back to the computer and you sit and watch. Press
-any button on your controller to jump back in as the nearest bandmate.
-
-![The Choose-who-to-be menu](images/22-multiplayer-menu.png)
-
-> **Not enough controllers?** Twinstick needs controller 2: without it the setting is shown dimmed, and moving off it
-> turns it back off (a saved game starts with it off if controller 2 isn't plugged in). Friends can plug in and press
-> Start whenever they like.
-
-> **HINT:** Holding **Start** during a story scene will skip it. Let go to cancel.
-
-![Hold Start to skip](images/08-hold-to-skip.png)
-
----
-
-### STARTING THE GAME
-
-![Title screen](images/09-title-screen.png)
-
-Turn the power ON. Enjoy the modern 16khz reproduction of the Beatuls beautiful voices! Press **START** once your shock and awe has subsided.
-
-- **The first time you play**, the **New Game Settings** screen appears first. Choose how you'd like to play, then select **Start New Game**. See the Settings section for more information.
-
-  ![New Game Settings](images/10-new-game-settings.png)
-
-- **If you have a saved game**, you continue where you left off.
-- **Leave the title screen alone** and it plays the whole title song, right to the last line of the lyrics, before it
-  moves on to a demo scene.
-
-The game **saves automatically** as you play. A spinning record appears in the top-right corner whenever it saves.
-
----
-
-### THE BEAT-ULS SETTINGS MENU
-
-![Beat-Uls Settings](images/11-settings-menu.png)
-
-Pause the game and press **D-Pad Up**. (The pause screen itself always opens on **Select Item**.) Move with the Control Stick or D-Pad (the list wraps around top to bottom),
-change a setting with **Left/Right**, and close with **B**. Hold **Up** or **Down** to scroll quickly. Your settings are saved with your game.
-
-| Group | Setting | What it does |
+| | Beatul | Special move |
 |---|---|---|
-| **Display** | Widescreen | Off or 16:9 |
-| | Minimap | Show or hide the corner map |
-| | Lyrics/names | What the sing-along bar and name tags show: lyrics, names, both, or smaller versions |
-| | Hide HUD | Hide hearts, rupees and buttons for a clean picture |
-| **Audio** | Music / Effects / Voices | Separate volume levels, 0–100% |
-| | Low HP beep | Turn the low-health beeping on or off. You're welcome |
-| **Controls** | Controls | Classic or Twinstick, for player 1 (see [the controls](#using-the-n64-controller)) |
-| | Multiplayer | On (friends press Start to join; shows who has) or Off |
-| | Invert cam | Invert the camera horizontally, vertically, or both |
-| | Camera speed | 50% to 200% |
-| | Z-Target | Switch or Hold |
-| | Flick target | Change targets with the right stick (Twinstick) or D-Pad Left/Right |
-| | Rumble | Rumble Pak on or off |
-| **Gameplay** | Text speed | Normal, Fast or Instant |
-| | B skips text | **Always** (default): B and the text speed hurry every message, even ones the game marks unskippable. **When allowed**: the original rule |
-| | Hold Start | Hold Start to skip story scenes |
-| | Quick items | Skip the hold-it-over-your-head pose for chest items you already have |
-| | Item magnet | **On** (default): rupees and items swirl into Link when he's near. Off: pick them up by hand |
-| | Damage taken | Half, Normal, Double, Quadruple or One hit KO |
-| | Beatuls help | Whether the rest of the band joins in when you fight |
-| | | **Start New Game** · **Quit Game** |
+| ![John](images/03-john.png) | **JOHN**, the clever one. Throws rocks at whatever is bothering you. Sometimes throws them at whatever is *not* bothering you. | **Rock throw:** conjures a rock and hurls it at the nearest enemy, or straight ahead |
+| ![Paul](images/04-paul.png) | **PAUL**, the cute one. Throws himself at whatever is bothering you. | **Ground pound:** a hop, a slam, and a shockwave that knocks back everything around him |
+| ![George](images/05-george.png) | **GEORGE**, the quiet one. Just wants to shop and spin. His sweetheart **Pattie** has a song named after her. | **Spinning sweep:** two fast spins that hit everything around him |
+| ![Ringo](images/06-ringo.png) | **RINGO**, the funny one. Jumps far higher than the others, and [attacks much faster](#ringo-and-his-drumsticks). | **Front-flip leap:** a long, high flip that lands on whatever is in front of him |
 
-> **COMING SOON: HARD MODE** — a mode designed around the Beatuls' help, so the bosses are a fair fight against four
-> musicians and you.
-
----
-
-### THE BAND AT YOUR SIDE
+### Your companions
 
 ![The band following Link](images/12-band-following.png)
 
+- Your bandmates know their way around the forest. If one gets lost, he will catch up. No one knows how.
+- When they see an opening, they attack with a flipping jump or, about one time in three, a special move.
+- **Watch out for John's rocks!** In a dungeon, a stray one may knock you off your feet but will not hurt you. Outdoors, or
+  at a Waffle House, it hurts. Duck!
 
-- **They follow you** and they know their way around. If one gets lost, he will drop out of
-  the sky to catch up. No one knows how.
-- **They fight with you.** With **Beatuls help** turned on, your bandmates attack when they see an opening.
-  Most of the time it's a flipping attack jump (you'll see the afterimages), but about one time in three they pull
-  out their
-  [special move](#multiplayer-controls-up-to-four-controllers) instead.
-- **John throws rocks.** He picks them up and throws them at enemies. Usually. In a dungeon a stray rock won't hurt
-  you, but it might still knock you off your feet. Out in the forest or at a Waffle House? Duck.
-- **Everybody wears a name tag**, so you always know who's who. Name tags can be turned off in the settings.
-
----
-
-### SWAPPING BEATULS
-
-You play as one Beatul at a time. The other three are never far away when adventuring.
+### Swapping Beatuls
 
 ![The Swap prompt](images/13-swap-prompt.png)
 
-Walk up to a bandmate and stand still (or Z-Target him). When the **A Button** says **Swap**, press it. You'll
-trade places, and from then on you play as him. Your save remembers who you are.
+Stand still beside a bandmate, or Z-Target him. When the A Button reads **Swap**, press it to trade places. From then on
+you play as him, each having their own quirks when inhabiting Link.
 
 ---
 
+## 3. CONTROLLER FUNCTIONS
 
-**THE Instrument SWITCHER**
+![Controller diagram](images/07-controller.png)
 
-![The Instrument Switcher](images/15-ocarina-switcher.png)
+Two control styles are available. Choose **Classic** or **Twinstick** next to **Controls** in the
+[Beat-Uls Settings](#11-the-beat-uls-settings).
 
-Once you own more than one instrument, pressing the C Button an instrument is set to opens the **Instrument Switcher**.
-Choose an instrument with the Control Stick or D-Pad, then press **A** (or the same C Button) to play it. There will be several instruments to unlock, keep an eye out for them all!
+### Classic (one controller)
+
+Buttons not listed here work as they do in Ocarina of Time.
+
+| Button | Function |
+|---|---|
+| **L Button** | **Jump** |
+| **A Button** | Action, plus **Swap** beside a bandmate. **Hold** during a group of story scenes to skip all of them; let go to cancel |
+| **B Button** | Attack with the Left Hand weapon, or with both weapons if you hold two. **Counterstrike** while guarding |
+| **R Button** | Raise your shield, or guard with your Right Hand weapon |
+| **+ Control Pad Left / Right** | While Z-Targeting: switch to the next target |
+| **START** | Pause. **Hold** during a story scene to skip it; let go to cancel |
+
+![Hold Start to skip](images/08-hold-to-skip.png)
+
+### Twinstick (two controllers)
+
+For players who like to steer the camera themselves. Connect a second controller to socket 2, or have your emulator map
+a second analog stick and it's A button.
+
+| Control | Function |
+|---|---|
+| **Controller 1** | Same as Classic, except that the L Button does not jump |
+| **Controller 2 Control Stick** | Turn the camera, aim items, and flick to switch targets while Z-Targeting |
+| **Controller 2 A Button** | **Jump** |
+
+*NOTE: Twinstick is not available unless a second controller is connected. A saved game that used it starts in Classic if
+controller 2 is missing.*
+
+Controls for players 2 to 4 are in the [Multiplayer](#10-multiplayer) chapter.
+
+### Accessories
+
+- **Expansion Pak™ (required).** Must be installed to play.
+- **Rumble Pak™.** Rumble can be turned on or off in the settings.
+- **Controller Pak™.** Carries your progress to future Episodes. See [Saving](#saving-your-game).
 
 ---
 
-### SING ALONG!
+## 4. STARTING THE GAME
+
+![Title screen](images/09-title-screen.png)
+
+Turn the power ON and press START at the title screen.
+
+**First time playing?** The **New Game Settings** screen appears. Set the game up as you like it, then select **Start New
+Game**. You can change your choices at any time.
+
+![New Game Settings](images/10-new-game-settings.png)
+
+**Returning players** continue where they left off.
+
+### Other ways to start
+
+Hold one of these buttons on the title screen, then press START.
+
+| Hold | What it does |
+| --- | --- |
+| **B Button** | **Start with every song.** A game with the story already told and every item in your pockets, an ocarina included, so nothing stands between you and the music. The Great Deku Tree's mouth is open, and the sign beside him will replay the ending. This game is never saved, and the one you have saved is left alone |
+| **C Down** | **Soundtrack mode.** Every song on one list. Choose one with the Control Stick and press A to hear it with its words, or to watch the scene it belongs to. Press B to stop, and B again to go back to the title screen |
+
+### Saving your game
+
+The game **saves automatically** as you play. A spinning record appears in the top-right corner of the screen each time.
+Do not turn the power OFF while it is turning.
+
+Your game is saved on the cartridge. If a Controller Pak with **27 free pages** is connected, a second copy is kept there
+so that your progress can be carried into later Episodes. When the two differ, the newer one is loaded. The title screen
+will warn you if the Controller Pak is missing, full or unreadable; you can still play from the cartridge.
+
+To stop playing, choose **Quit Game** in the settings. You will be asked whether to save.
+
+---
+
+## 5. THE PAUSE SCREENS
+
+Press START to pause. The game always opens on the **Select Item** Subscreen.
+
+| Button | Function |
+|---|---|
+| **+ Control Pad Up** | Open the [Beat-Uls Settings](#11-the-beat-uls-settings) |
+| **+ Control Pad Left** | Look at the item under the cursor in 3-D |
+| **A Button** | Equip. Where several kinds share one space, choose between them |
+| **C-Down Button** *(Equipment)* | Take off the sword or shield under the cursor |
+
+### The Equipment Subscreen
+
+![The Equipment Subscreen](images/14-pause-items.png)
+
+The sword row is now your **Left Hand**, and the shield row your **Right Hand**. A single space may hold more than one
+weapon, so press A to see what is inside.
+
+**To hold a second weapon,** move the cursor to the Mirror Shield's space and press A. Any one-handed weapon you own and are
+not already holding is listed there beside your shields.
+
+---
+
+## 6. BASIC ACTIONS
+
+**You play as adult Link** for the entire adventure, with all of Child link's gear usable. 
+
+### Jumping
+
+You no longer need a ledge to jump. Press the Jump Button at any time.
+
+- **Triple jump:** keep running and jump again each time you land for progressively higher jumps.
+- **Rolling jump:** jump in the middle of a roll for extra height.
+- **Sidestep and backflip:** jump while moving sideways or backward.
+- **Jump Attack:** jump and press B.
+
+### Picking things up
+
+- Rupees, hearts and other items spiral toward Link when he comes near. This is the **Item magnet**, and it can be
+  turned off.
+- Rupees, recovery hearts and magic jars go straight into your pockets, with no message to read.
+- **Din's Fire** now cuts the grass and bushes it touches, and they drop whatever they hold.
+
+---
+
+## 7. WEAPONS AND COMBAT
+
+This is where the game differs most from Ocarina of Time. Link has two hands, and thanks to the Beatuls, you decide what goes in each of them!
+
+### Weapon types
+
+| Type | Example | Behavior |
+|---|---|---|
+| **Small sword** | Kokiri Sword | One-handed. Short reach |
+| **Medium sword** | Master Sword | One-handed. Longer reach and more damage |
+| **Drumstick** | Ringo's Drumsticks | One-handed, one for each hand. Made of wood, so they can catch fire |
+| **Long sword** | Biggoron's Sword | Two-handed. Longest reach and heaviest blows |
+| **Others?** | ? ? ? | You have to find them first! |
+
+More weapons of each type are waiting to be found. Not all of them are swords.
+
+### What can be combined?
+
+| Left Hand | Right Hand | Style |
+|---|---|---|
+| Small sword, medium sword or drumstick | **Shield** | **Sword and shield.** The safest defense |
+| Small sword, medium sword or drumstick | **Small sword, medium sword or drumstick** | **Dual wield.** Fast combos and counterstrikes, but a risky guard |
+| Long weapon | *Nothing* | **Two-handed.** Power and reach, with no shield or second weapon |
+
+- You may mix types freely, such as a medium sword with a small one. Each weapon keeps its own reach and strength.
+- You cannot hold the same sword in both hands. If you put your Right Hand's sword in your Left Hand, the two trade places.
+- Equipping a long weapon puts your Right Hand weapon away.
+
+### Fighting with two weapons
+
+Press B repeatedly for a **six-hit combo**: left, right, left, right, left, then both weapons at once in a crossing
+finisher.
+
+**Spin attack.** Both blades glow as you charge, and the magic blast reaches nearly **twice as far**. It also costs
+**twice the magic**. If you do not have enough, there will be no blast.
+
+### Guarding with a weapon
+
+Hold R to guard with your Right Hand weapon. A weapon is not a shield, so there's no guarantees: 
+
+- **Half** of all attacks get through.
+- Most of the others are blocked.
+- About **one attack in ten** bounces off and knocks the enemy back.
+
+With good timing, you can leave chance out of it.
+
+| Technique | How to do it | Result |
+|---|---|---|
+| **Timed block** | Press **R** just as the attack lands | The attack always bounces, and the enemy is stunned |
+| **Counterstrike** | While guarding with R, press **B** just as the attack lands | The attack is stopped, and the enemy is thrown back and takes **twice the damage it was about to deal** |
+
+You will know when you get it right: the action **freezes time for an instant**. A counterstrike adds a burst of sparks and
+a mighty crack, and nothing can hurt you for a moment afterward.
+
+> **HINT:** Tapping the button over and over will not work. Wait for the blow, then press once.
+
+> **HINT:** Bosses cannot be stunned or thrown usually, and a counterstrike will not harm an enemy that swords cannot harm.
+
+### Ringo and his drumsticks
+
+Ringo keeps time better 
+than anyone. Play as him with a **drumstick in each hand**, and he will:
+
+- attack at **nearly double speed**,
+- run the combo twice for **twelve hits** in a row, and
+- play a different drum with every hit.
+
+If Link takes both drumsticks, a computer-controlled Ringo will have none left for himself.
+
+![In battle with the band](images/18-boss-battle.png)
+
+---
+
+## 8. ITEMS AND EQUIPMENT
+
+### Choosing between kinds
+
+![Choosing an instrument](images/15-ocarina-switcher.png)
+
+Instruments, bottles, the Slingshot, the Hookshot, Bombchus and some stranger items come in more than one kind.
+
+1. On the Select Item Subscreen, move the cursor to the item and press **A** to see the kinds you own.
+2. Pick one with the Control Stick and press **A** again.
+3. Press a **C Button** to set it there.
+
+Each C Button remembers its own kind, so you can carry two different shots or two instruments at the same time.
+
+### Clothing
+
+Sets of stage clothes reminiscent of the Beatles **Sgt. Pepper's** Lonely Hearts Club suits, their iconic **Colorless Suits** and the suits from the **Abbey Road** album art, which take the places of the three tunics. Each
+Beatul has his own outfit in every set.
+
+
+---
+
+## 9. SONGS AND LYRICS
+
+### Sing along!
 
 ![The lyrics bar](images/16-lyrics-bar.png)
 
-Almost every song in this game was written and performed by The Beatuls. When they sing, the words scroll across the **lyrics bar** at the bottom of the screen in time with the music, karaoke style. 
+Almost every song in this game is performed by The Beatuls. When they sing, the words cross the **lyrics bar** at the bottom
+of the screen in time with the music. You can shrink the bar or hide it in the settings.
 
-Choose Options for making the bar smaller or hidden are in the Settings Menu. See the Settings section for more information. 
+### The music note
 
----
+On the Quest Status Subscreen, a single **music note** holds the default Ocarina of Time songs, leaving room for the additional songs to discover. Select it and press **A** to open the
+song selector.
 
+- Press **Left** or **Right** to see each song you know and its notes.
+- Press **A** to hear it.
+- For harder songs with sharps and flats, A small **#** beside a note means hold **R** to play it. A small **b** means hold **Z**.
 
-### NOTES FOR ALTERNATIVE UNIVERSES LACKING BEATULS
-
-
-**The band**
-- Play as **John, Paul, George or Ringo**; the other three follow you as companions with name tags.
-- **Swap** to any bandmate with the A Button
-- Companions **fight alongside you** (optional), keep their distance, and attack with spinning jumps, or one time in
-  three with their special move: Paul's ground pound, George's spinning sweep or Ringo's front-flip leap.
-- **1–4 players:** in **Multiplayer**, controllers 2–4 each play a Beatul (P2/P3/P4 over their heads), with
-  jumps, attack jumps, a special move each and a Start menu to switch who you are. With Twinstick, player 1 keeps controllers 1 and 2 and friends join on 3 and 4.
-- John picks up and **throws rocks** at enemies.
-- Companions **find their way** around the forest, and drop back in if they get lost.
-- Beatul-themed **outfits, faces and portraits**, plus guest stars featured in RednasVGM's videos.
-
-**Music**
-- All accessible music rebuilt from the Beatuls' voices, with a sentence-mixed sing-along.
-- A **karaoke-style lyrics bar** that follows the vocals, with item icons in the words.
-- A **quick-speech** version of the Great Deku Tree's lines.
-- Echo on the vocals inside the Deku Tree.
-- Separate **Music, Effects and Voices** volume controls.
-
-**Story and scenes**
-- A new **nightmare intro** featuring **The Tax Man**.
-- New dialogue for the Great Deku Tree and friends.
-- A secret bonus battle.
-- **Hold Start to skip** story scenes.
-
-**Controls and comfort**
-- **Jump** with L (Classic) or controller 2's A Button (Twinstick only; otherwise controller 2 belongs to P2).
-- **Twinstick** mode: second-stick camera and aiming, camera speed, and horizontal/vertical inversion.
-- **Multiplayer** for up to four players (three with Twinstick).
-- **Flick targeting**, **Hold or Switch** Z-Targeting, rumble on/off.
-- **Text speed** up to Instant, and **B skips text** even where the original makes you wait; **Quick items**; **damage** from half to one-hit KO.
-- **Item magnet** (on by default, in the settings): rupees, hearts and other pickups spiral into Link.
-- **Din's Fire cuts grass:** bushes and grass inside the flames are cut a moment later, one by one, and drop what they hold.
-- The **pause screen always opens on Select Item.**
-- No more "You got a Green Rupee!": rupees, recovery hearts and magic jars go straight into your pockets.
-- **Widescreen 16:9** with a wide HUD and lyrics bar, remembered between sessions.
-- **Hide HUD**, minimap on/off, low-health beep on/off.
-
-**Menus and saving**
-- The **Beat-Uls Settings** menu on the pause screen (D-Pad Up).
-- A **New Game Settings** screen on your first start.
-- **Quit Game** with a save prompt, to the title screen or the HackerOoT screen.
-- A spinning-record **save icon** in the top-right corner each time the game saves.
-- Renamed items and songs in the original game's lettering.
-- A **title screen** that shows your current Beatul.
-
-**Under the hood**
-- Built on **HackerOoT**, with Sauraen's **F3DEX3** graphics microcode. Requires the **Expansion Pak**.
+To perform a song, take out your favorite instrument and play the notes as usual.
 
 ---
 
-### WARNING: THE CORRUPTER
+## 10. MULTIPLAYER
 
-Somewhere in the quest you may be handed the **Corrupter**, an item that scrambles bits of the game
-while you play. Read this before you use it:
+![Players 2-4 with their numbers](images/21-multiplayer.png)
 
-- It can cause **crashes and lost save data**, and may even damage real hardware, however carefully it is kept to "safe"
-  corruptions. **Saving is switched off** from the first corruption until you reset the game, and even then it can't promise
-  your saves, or other games' saves on a Controller Pak, are safe.
-- It can cause **flashing lights and patterns**. **Do not use it if you have photosensitive epilepsy or get seizures.**
+Up to three friends can take over your bandmates at any time. Player 1 always plays as Link.
+
+### Joining the game
+
+1. Connect a controller to socket 2, 3 or 4 and press **START** on it.
+2. In the forest, player 1 should walk up to a bandmate to hand him over. In a dungeon, everyone joins right away.
+
+If player 1 uses Twinstick, sockets 1 and 2 are both taken, so friends join on controllers 3 and 4. If a controller is
+unplugged, the computer takes over that Beatul.
+
+### Controls for players 2 to 4
+
+| Button | Function |
+|---|---|
+| **Control Stick** | Walk / run |
+| **A Button** | Jump |
+| **B Button** | Attack jump, a flipping leap that hits whatever it lands on |
+| **C-Left Button** | [Special move](#2-meet-the-band) |
+| **START** | Choose who to be |
+
+### Choosing who to be
+
+![The Choose-who-to-be menu](images/22-multiplayer-menu.png)
+
+Press START, pick a name and press A. You trade places with that Beatul, whether the computer or a friend is playing him. If
+you pick player 1's Beatul, he runs over and swaps with you.
+
+Choose **No one** to take a break. Press any button to come back as the nearest bandmate.
+
+### Sharing the screen
+
+- **Split off:** everyone shares one picture, and the camera pulls back to keep the band in view. If you wander too far, you
+  will be fetched.
+- **Split on:** each player gets a window. With three or four players, the screen divides into quarters. 2 players get the choice between a vertical and horizontal split. 
 
 ---
 
-### HOW TO PATCH YOUR GAME
+## 11. THE BEAT-ULS SETTINGS
+
+![Beat-Uls Settings](images/11-settings-menu.png)
+
+Pause the game and press **Up** on the + Control Pad. Move **Up** and **Down** to select a setting, **Left** and **Right** to
+change it, and press **B** to close. Settings are saved with your game.
+
+| | Setting | Choices |
+|---|---|---|
+| **Display** | Widescreen | Off or 16:9. Set your TV or emulator to stretch the picture to match |
+| | Minimap | On or Off |
+| | Lyrics/names | Show the lyrics bar, name tags, both, or smaller versions |
+| | Hide HUD | Hide the hearts, Rupees and buttons |
+| **Audio** | Music, Effects, Voices | A separate volume for each |
+| | Low HP beep | On or Off. You're welcome |
+| **Controls** | Controls | Classic or Twinstick |
+| | Multiplayer | On or Off. When On, friends join with START |
+| | Split | Off, Top/Bottom, Left/Right or Quadrants |
+| | Invert cam | Horizontal, vertical or both |
+| | Camera speed | 50% to 200% |
+| | Camera dist | How far the camera stays from Link. At the closest setting, choose which **Shoulder** it looks over |
+| | Z-Target | Switch or Hold |
+| | Flick target | Change targets with a flick while Z-Targeting |
+| | Rumble | On or Off |
+| | Edit Buttons | Change how the on-screen buttons look |
+| **Gameplay** | Text speed | Normal, Fast or Instant |
+| | B skips text | Always, or only when Ocarina of Time would allow it |
+| | Hold Start | Hold START to skip story scenes |
+| | Quick items | Skip the pose for chest items you already have |
+| | Item magnet | On or Off |
+| | Damage taken | Half, Normal, Double, Quadruple or One hit KO |
+| | Beatuls help | Whether your bandmates join in when you fight |
+| | Cheats | A page of tricks. Those marked **(!)** can break the game, so use them with care. Cheats switch off when you load a game |
+| | Debug options | Tools for testing the game. You will not need them to play |
+
+> **CAUTION: ** We do not recommend using a **Big** head and a **Deep** voice at the same time. It's technically safe, just disturbing. 
+
+---
+
+## 12. HINTS AND SECRETS
+
+![Inside the Great Deku Tree](images/17-deku-tree.png)
+
+- **Practice on something small.** Learn to time your non-shield guard against a weak enemy before you try it on a strong one.
+- **Look behind things.** Some of the best finds are just out of sight of a path you have walked many times.
+
+> **THE SECRET BOSSES.** The guardian of the dungeon is not the only challenge in this Episode. Several **secret bosses** are
+> hiding in Hyrule, waiting to mess with the Beatuls. 
+---
+
+## 13. HOW TO PATCH YOUR GAME
 
 This download is a **zip of patches and a script**, not a game. The patches (`.bps` files) contain only the differences
-between the original games and The Beatuls. To play, you build your game from **your own** copies of the originals. We can't
-give you the games themselves, please don't ask.
+between the original games and The Beatuls. You build the game from **your own** copies of the originals. We can't give you
+the games themselves, so please don't ask.
 
-#### 1. What you need
+### What you need
 
 - **The Legend of Zelda: Ocarina of Time**, **USA (NTSC-U), version 1.2** ("Rev 2"), dumped from your own cartridge.
-- **The Legend of Zelda: Majora's Mask**, **USA**, dumped from your own cartridge (the mod borrows from it).
-- Any byte order (`.z64`, `.v64` or `.n64`): the script fixes it. Version 1.0 or 1.1 of Ocarina of Time, the PAL versions, the GameCube/Virtual Console versions and Master Quest **will not work**; the script tells you if a ROM isn't the right one.
-  The checksums it expects (SHA-256, in `.z64` order):
+  Versions 1.0 and 1.1, PAL, GameCube, Virtual Console and Master Quest **will not work**.
+- **The Legend of Zelda: Majora's Mask**, **USA**, dumped from your own cartridge. The mod borrows from it.
+- **Python 3.6 or newer** (https://www.python.org/downloads/) (If you are not comfortable manually combining the roms and patching the resulting file, the py script does it all.)
 
-  ```
-  Ocarina of Time 1.2   49acd3885f13b0730119b78fb970911cc8aba614fe383368015c21565983368d
-  Majora's Mask (USA)   efb1365b3ae362604514c0f9a1a2d11f5dc8688ba5be660a37debf5e3be43f2b
-  ```
-- **Python 3.6 or newer** (https://www.python.org/downloads/). Nothing else.
+Either ROM can be `.z64`, `.v64` or `.n64`; the script adjusts accordingly. It also checks that you have the right
+versions. The checksums it expects (SHA-256, in `.z64` order) are:
 
-#### 2. Make the game
+```
+Ocarina of Time 1.2   49acd3885f13b0730119b78fb970911cc8aba614fe383368015c21565983368d
+Majora's Mask (USA)   efb1365b3ae362604514c0f9a1a2d11f5dc8688ba5be660a37debf5e3be43f2b
+```
 
-1. **Extract the whole zip** to a folder and put your two ROMs in it, named `oot12.z64` and `mm.z64` (any extension works).
-2. Run it: on **Windows** double-click `Make-Beatuls.bat`; on **Mac/Linux** run `./make-beatuls.sh`
-   (if it says "permission denied": `chmod +x make-beatuls.sh`).
-3. **Pick a build** when it asks (the zip has four, see below). **Not sure? Choose "I don't know"**: it makes all four
-   and you can try each one and keep the one that runs best. It takes about a minute per build.
+### Making the game
+
+1. **Extract the whole zip** to a folder. Put your two ROMs in it, named `oot12.z64` and `mm.z64` (any of the three
+   extensions works).
+2. On **Windows**, double-click `Make-Beatuls.bat`. On **Mac or Linux**, run `./make-beatuls.sh`. If it says "permission
+   denied", run `chmod +x make-beatuls.sh` first.
+3. **Pick a build** when it asks. Not sure? Choose **"I don't know"** to make all four, then keep the one that runs best.
+   Each takes about a minute.
 
 | Build | What it is |
 |---|---|
-| **F3DEX3, compressed** | The intended version: the newer graphics microcode in a smaller ROM. Needs an accurate, up-to-date emulator |
-| **F3DEX3, uncompressed** | The same graphics in a larger, simpler ROM. Try it if the compressed one misbehaves |
+| **F3DEX3, compressed** | The intended version. Newer graphics microcode in a smaller ROM. Needs an accurate, up-to-date emulator |
+| **F3DEX3, uncompressed** | The same graphics in a larger, simpler ROM. Try it if the compressed one misbehaves, may be too large for older emulators |
 | **Compatibility, compressed** | Standard F3DEX2 graphics, for emulators that can't run F3DEX3 |
-| **Compatibility, uncompressed** | The standard graphics in the larger, simpler ROM: the most forgiving of the four |
+| **Compatibility, uncompressed** | Standard graphics in the larger, simpler ROM. The most forgiving of the four, may be too large for older emulators |
 
-If a game looks broken (missing or garbled graphics) or won't start, try the next one down the list. To skip the question,
-run the script with `--build 1` (a number from the menu) or `--build all`. The patches check their checksums on purpose, so
-wrong or damaged ROMs can't produce a broken game; the script says what's wrong. `ootmm&k.tmp` is the two games glued
-together while patching: delete it afterwards (or add `--delete-tmp`).
+If the graphics look wrong or the game won't start, try the next build down the list.
 
-*Prefer a patcher program instead of running a script?* Every patch is made against the two games glued together (Ocarina of Time first, then Majora's
-Mask, 64 MB, big-endian) MM pasted immediately after OOT, ideally in an hex editor. A patcher like Flips or Rom Patcher JS only works on that file: the script's `ootmm&k.tmp`.
+### For advanced users
 
-#### 3. Play it
+- To skip the question, run the script with `--build 1` (a number from the menu) or `--build all`.
+- `ootmm&k.tmp` is a working file you can delete afterward, or add `--delete-tmp` to have the script do it.
+- To use a patcher such as Flips or Rom Patcher JS instead, apply the patch to `ootmm&k.tmp`. That file is the two games
+  joined together: Ocarina of Time first, then Majora's Mask directly after it (64 MB, big-endian). You can also make it
+  yourself in a hex editor.
 
-- **The Expansion Pak is required.** In an emulator, make sure the Expansion Pak (8 MB memory) is turned on.
-- **Emulators:** The F3DEX3 builds use advanced graphics microcode. They have been played on **Gopher64** and
-  **ares** on **Linux** so far. Other emulators and graphics plugins, browser emulators, and real hardware with a flash cart have **not been confirmed**, and some may show broken graphics or fail to start: that's what the **Compatibility** builds are for.
-- **Twinstick** mode needs a second controller, an emulator that allows mapping P2's buttons and sticks to P1's controller, or an external program like Ctrlassist that lets you map one real controller as two virtual controllers. Currently it simply maps the control stick as the right/camera stick, and maps P2's A as an extra jump button. Dual-N64 controller mode coming as soon as I figure out a way to make that not suck by default. 
+### Playing the game
 
+- **Turn on the Expansion Pak** (8 MB of memory) in your emulator.
+- **Emulators:** the F3DEX3 builds have been played on **Gopher64** and **ares** on **Linux**. Other emulators, browser
+  emulators and real hardware with a flash cart have **not been confirmed**. If yours has trouble, use a Compatibility
+  build.
+- **Turn up the resolution.** On anything other than a real N64, we recommend at least **2x** the original resolution (your
+  emulator may call it 480i, 480p or Wii resolution). At 1x, some of the game's finer detail is lost until you get up close.
+- **Twinstick on a modern controller:** map your right stick to controller 2's Control Stick, and any button you like to
+  controller 2's A Button for jumping. If your emulator can't do that, a program such as Ctrlassist can present one
+  controller as two. A better layout for two real N64 controllers is planned.
+
+  
+  
+  For Linux, I have tested Gopher64 and ctrlassist (for twinstick)
+  
+  For Windows, I have tested ParaLLEl (RetroArch) 
+  
+  Apparently the latest version of GLideN64 has support for F3DEX3, but I have not personally tested this yet.
+  
+  GremlinEx apparently works on windows to split the controller for twinstick, but I have not tested this yet. 
+  
 ---
 
-### CREDITS
+## 14. CREDITS
 
-**The Beatuls: Ocarina of Time — Episode I** — an unofficial fan mod by **Esoteric Silicon**. Music by, and inspired by
-the videos of, **RednasVGM**.
+**The Beatuls: Ocarina of Time — Episode I** is an unofficial fan mod by **Esoteric Silicon**. Music by, and inspired by the
+videos of, **RednasVGM**.
 
-- Built with **HackerOoT** and the **Ocarina of Time decompilation** by the zeldaret and HackerN64 communities.
+- Built with **HackerOoT** and the **Ocarina of Time decompilation** by the zeldaret and HackerN64 communities. Material from
+  Majora's Mask was converted with the help of zeldaret's **Majora's Mask decompilation**.
 - **F3DEX3** graphics microcode by **Sauraen**.
+- **N64 console model** (Kokiri Forest) by **BitSoft** (https://bitsoft.itch.io,
+  https://www.cgtrader.com/designers/BitSoft), converted and recompressed for the N64.
+- **Ringo's Drumsticks** adapted from **"Drumstick 5A"** by **sti** (Pinshape), licensed under
+  [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Modified for Nintendo 64 compatibility.
+
+<details>
+<summary><b>More credits (these give away secrets!)</b></summary>
+
 - **"[Vinesauce] Vinny's Vineshroom"** (https://skfb.ly/onrzD) by **SaltySaveState**, licensed under
   [Creative Commons Attribution 4.0](http://creativecommons.org/licenses/by/4.0/). The model was simplified and
   retextured for the N64.
-- **N64 console model** (Kokiri Forest) by **BitSoft** (https://bitsoft.itch.io, https://www.cgtrader.com/designers/BitSoft), converted and recompressed for the N64.
+- **"7 Grand Dad sprites"** by **Chubby-McChubby**
+  (https://www.deviantart.com/chubby-mcchubby/art/7-Grand-Dad-sprites-794479336), listed under Creative Commons
+  Attribution-NonCommercial 3.0. Cropped and resized for the N64.
 
-**Development disclosure.** I designed and directed the creation of modding tools, tested builds, gave feedback, and edited its content using said tools and some manual programming. 
-I used AI coding assistants (ChatGPT Codex and Claude) extensively as programming and learning tools: they wrote
-much of the mod's C code (filling a knowledge gap from modern game development being simpler languages like C#), build scripts and editing tools under that direction. The HackerOoT project and its
-contributors made the underlying work we built upon, and should not be credited with, or blamed for, the AI-assisted mod code. Audio was processed using a stem splitter tool and Audacity to prepare the voice clips, and the custom-built tool (which feels a bit like old Fruity Loops, IYKYK) was used to edit the music, and align the samples with the music. Various other tools such as map editors, cutscene editors, text editors, and shortcuts between these tools were generated, while I used said tools to make the mod happen. One goal is for the Beatuls Tool to eventually become a general-purpose OOT/MM modding tool for the N64 version of the games. 
+</details>
 
-This is a non-commercial fan project and work of parody. It is not affiliated with or endorsed by Nintendo, The Beatles or their
-estates, RednasVGM, Vinesauce, or any other creator/IP/media included. *The Legend of Zelda* and *Nintendo 64* are trademarks of Nintendo. No ROMs are
-included or distributed. 
+### Development disclosure
+
+I designed and directed the creation of the modding tools, tested builds, gave feedback, and edited the game's content using
+those tools and manual programming.
+
+I used AI coding assistants (ChatGPT Codex and Claude) as programming and learning tools. Under that direction,
+they wrote a bunch of the mod's C code off of my c#-derived instructions, helped fix my subpar C code as it acted as an occasional tutor, wrote build scripts and dedicated editing tools for the mod, sped up the planning and research phases. The HackerOoT project and its contributors made the underlying work we built upon, and should
+not be credited with, or blamed for, any of this additional code.
+
+The voice clips were prepared with a stem splitter and Audacity. The OoT music was edited or replaced, and the samples aligned to it, in a
+custom-built tool (which feels a bit like old Fruity Loops, IYKYK). Other tools, such as the map, cutscene and text editors,
+were generated, and I used them to make the mod happen. One goal is for the Beatuls Tool to become a general-purpose
+modding tool for the N64 versions of Ocarina of Time and Majora's Mask.
+
+### How does the music fit? 
+
+I will expand on this later, but the fast version is that it turns out the format used for instrument samples works well for long (sometimes the length of a song) samples. This is how the songs I didn't get to sound right with the in-game music engine work. In order to mask the middling quality of this format, I usually split the song with a stem splitter, so I can get the vocals seperate, and run the two "samples" at once. Earlier on I was manually cutting the vocals up and allighing them with the song editor tool, but I realized I could get higher quality and smaller sizes by loading the whole vocal track up and having the build scripts handle chopping the vocal and backing tracks up (you can see this with the "debug music" vocals option.) The tool uses hashing to detect scan every sample and song for duplicate parts, even parts that are a bit different (stem splitters are imperfect) or different pitches and even tries to figure out which piece is the "most complete" to cover up holes from the stem splitting process. This technique was used for a few GBA titles (see the later Tony Hawk titles for my favorite example) but it works especially well thanks to the sentence mixing RednasVGM did. The easiest to spot is the BEATULS tag, which almost all break down into two variants. This method of chopping the repeating bits out saves 25% on it's own BEFORE cartridge compression. This allowed me to pack all these songs in without going over the arbitrary cartridge limit of 64MiB. Technically, the n64 could use up to 4GiB cartridges without bank switching, but the cost back then meant we never saw more than 64MiB, though I hear there was inklings of 128MiB carts before they realized that was a waste of money with the GameCube around the corner. Heck, we may have gotten THPS4 with the whole soundtrack if the prices came down a little faster... 
+
+Anyway, I am thinking of more ways to shrink things further, the current technique only works down to a certain size, since each slice adds a little data. Besides, at that point one is better off just getting MP3 or similar running, though that comes with it's own cost, mostly extra CPU usage. That said, it's not off the table, we did find some optimizations so perhaps there is room now for mp3s... if the next episode is a single rom, I probably did it. Otherwise each episode has to be it's own cartridge, there's barely room for one more song in Episode 1...
+
+### Legal notice
+
+This is a non-commercial fan project and work of parody. It is not affiliated with or endorsed by Nintendo, The Beatles or
+their estates, RednasVGM, Vinesauce, or any other creator, IP or media included. *The Legend of Zelda* and *Nintendo 64* are
+trademarks of Nintendo. No ROMs are included or distributed.
 
 <div align="center">
 
-*Nintendo® 64 · Expansion Pak™ required · Rumble Pak™ compatible · 1-4 players*
+*This booklet describes the game as of 29 December 2026.*
 
 **The Beatuls: Ocarina of Time for Nintendo 64 · EPISODE I**
 
