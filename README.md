@@ -565,7 +565,7 @@ trademarks of Nintendo. No ROMs are included or distributed.
 
 <div align="center">
 
-*This booklet describes the game as of 29 December 2026.*
+*This booklet describes the game as of 31 December 2026.*
 
 **The Beatuls: Ocarina of Time for Nintendo 64 · EPISODE I**
 
