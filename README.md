@@ -491,20 +491,15 @@ If the graphics look wrong or the game won't start, try the next build down the 
 ### Playing the game
 
 - **Turn on the Expansion Pak** (8 MB of memory) in your emulator.
-- **Emulators:** the F3DEX3 builds have been played on **Gopher64** and **ares** on **Linux**. Other emulators, browser
-  emulators and real hardware with a flash cart have **not been confirmed**. If yours has trouble, use a Compatibility
-  build.
 - **Turn up the resolution.** On anything other than a real N64, we recommend at least **2x** the original resolution (your
   emulator may call it 480i, 480p or Wii resolution). At 1x, some of the game's finer detail is lost until you get up close.
 - **Twinstick on a modern controller:** map your right stick to controller 2's Control Stick, and any button you like to
   controller 2's A Button for jumping. If your emulator can't do that, a program such as Ctrlassist can present one
   controller as two. A better layout for two real N64 controllers is planned.
 
+  **For Linux**, I have tested Gopher64 and ctrlassist for twinstick
   
-  
-  For Linux, I have tested Gopher64 and ctrlassist (for twinstick)
-  
-  For Windows, I have tested ParaLLEl (RetroArch) 
+  **For Windows**, I have tested ParaLLEl (RetroArch) 
   
   Apparently the latest version of GLideN64 has support for F3DEX3, but I have not personally tested this yet.
   
