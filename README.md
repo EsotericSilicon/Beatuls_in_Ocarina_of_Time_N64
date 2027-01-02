@@ -186,6 +186,26 @@ will warn you if the Controller Pak is missing, full or unreadable; you can stil
 
 To stop playing, choose **Quit Game** in the settings. You will be asked whether to save.
 
+### Transfer Pak™ gifts
+
+Own any Game Boy games? Plug a **Transfer Pak** into any controller, insert a Game Boy Game Pak, and turn the power ON.
+When you start your game, a portal opens near Link and gifts tumble out of it. Walk over them to pick them up. The name of
+your Game Boy game appears on the left side of the screen.
+
+| Game Boy Game Pak | Your gift |
+| --- | --- |
+| **The Legend of Zelda: Link's Awakening** | A shower of Rupees |
+| **The Legend of Zelda: Oracle of Ages** (USA) | One giant Rupee, worth 200 |
+| **The Legend of Zelda: Oracle of Seasons** | One giant Rupee, worth 200 |
+| **Final Fantasy Adventure** | Three weapons of legend |
+| **Final Fantasy Legend**, **II** or **III** | (the same) Three weapons of legend |
+| **Any other Game Boy game** | A red Rupee, for your trouble |
+
+- Insert the Game Pak **before** you start your game. It is only checked then.
+- Gifts arrive **once each time you turn the power ON**.
+- Have more than one Transfer Pak? Every controller's Game Pak gives its own gift. Two copies of the same game count as one.
+- A controller holds one Pak at a time. To use a Controller Pak as well, plug it into another controller.
+  
 ---
 
 ## 5. THE PAUSE SCREENS
@@ -263,11 +283,10 @@ More weapons of each type are waiting to be found. Not all of them are swords.
 
 ### Fighting with two weapons
 
-Press B repeatedly for a **six-hit combo**: left, right, left, right, left, then both weapons at once in a crossing
-finisher.
+ **Six-hit combo** Press B repeatedly
 
 **Spin attack.** Both blades glow as you charge, and the magic blast reaches nearly **twice as far**. It also costs
-**twice the magic**. If you do not have enough, there will be no blast.
+**twice the magic**. 
 
 ### Guarding with a weapon
 
