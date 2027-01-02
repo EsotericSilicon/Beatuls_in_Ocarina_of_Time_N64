@@ -3,7 +3,7 @@
 > *An unofficial fan mod of The Legend of Zelda: Ocarina of Time, distributed as a patch. You need your own copy of
 > Ocarina of Time, as well as Majora's Mask. If you just want to play, go straight to [How to Patch Your Game](#13-how-to-patch-your-game).*
 
-![Front of the box](images/01-box-art.png)
+![Front of the box](images/01-box-art-1.png)
 
 <div align="center">
 
