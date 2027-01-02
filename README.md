@@ -583,4 +583,8 @@ trademarks of Nintendo. No ROMs are included or distributed.
 
 **The Beatuls: Ocarina of Time for Nintendo 64 · EPISODE I**
 
+If you have already bought RednasVGM a coffee, and still feel generous, feel free to <a href="https://ko-fi.com/esotericsilicon ">toss me a coffee as well</a>! 
+
+
+
 </div>
